@@ -6,4 +6,4 @@
 
 Source of these diagrams in SVG - [link](https://github.com/svofski/vector06cc/blob/master/doc/arch.svg).
 
-See [ImplementationNotes](ImplementationNotes.md) for detailed description.
+See [ImplementationNotes](ImplementationNotes) for detailed description.
