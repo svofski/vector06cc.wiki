@@ -44,7 +44,7 @@ See also: [Scan Codes Demystified](http://www.quadibloc.com/comp/scan.htm)<sub>e
 
 See also: [Interfacing the AT keyboard](http://www.beyondlogic.org/keyboard/keybrd.htm)<sub>external</sub>
 
-See also: [Техническое описание](Technical_Description.md)
+See also: [Техническое описание](Technical_Description)
 
 
 ---
@@ -68,13 +68,13 @@ Important signals in the toplevel:
 
 `kvaz` is basically just another level of SRAM multiplexer. Its mode of operation is controlled by the ramdisk control register. Depending on configuration, it would select SRAM page, bits [16:15] of external SRAM address bus, during regular memory access (in window mode) or stack access (in stack mode). Output `ramdisk_page` is then fed through to `sram_map` module where it's joined into the complete SRAM address.
 
-See also: [Описание функционирования квазидиска](ramdisk.md), [JTAG\_Implementation](JTAG_Implementation.md).
+See also: [Описание функционирования квазидиска](ramdisk), [JTAG\_Implementation](JTAG_Implementation).
 
 
 ---
 
 # Floppy Drive #
-_This section describes inner structure of floppy drive emulator. For information about using it, see [HOWTO\_Floppy](HOWTO_Floppy.md)._
+_This section describes inner structure of floppy drive emulator. For information about using it, see [HOWTO\_Floppy](HOWTO_Floppy)._
 
 ## Theory ##
 ### Overview ###
@@ -90,7 +90,7 @@ Some information about WD1793:
   * [EMULib has C-source of the WD1793 emulator](http://svn.akop.org/psp/trunk/fms/EMULib/)<sub>external</sub>
   * [ELM: How to MMC/SD](http://elm-chan.org/docs/mmc/mmc_e.html)<sub>external</sub>
   * [Generic FAT Filesystem module](http://elm-chan.org/fsw/ff/00index_e.html)<sub>external</sub>
-Also see Technical\_Description for Vector-06C port map, [Секреты Вектора от Лебедева](VectorSecrets_by_Lebedev.md) and [Секреты Вектора и Кристы](SVK1_Floppy.md)
+Also see Technical\_Description for Vector-06C port map, [Секреты Вектора от Лебедева](VectorSecrets_by_Lebedev) and [Секреты Вектора и Кристы](SVK1_Floppy)
 
 ## Practice ##
 
@@ -176,4 +176,4 @@ When ScrollLock key is pressed, "not in matrix" bit is forced for all keys in th
 ---
 
 # Sound #
-See [SoundCodec](SoundCodec.md)
+See [SoundCodec](SoundCodec)
