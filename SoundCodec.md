@@ -1,15 +1,17 @@
 # Modules #
 
-  * [soundcodec.v](http://vector06cc.googlecode.com/svn/trunk/src/DE1/soundcodec.v) sound interface toplevel
-  * [audio\_io.v](http://vector06cc.googlecode.com/svn/trunk/src/DE1/audio_io.v) codec interface
-  * [I2C\_AV\_Config.v](http://vector06cc.googlecode.com/svn/trunk/src/DE1/I2C_AV_Config.v) audio codec configurator (C)2006 Altera Corporation
-  * [I2C\_Controller.v](http://vector06cc.googlecode.com/svn/trunk/src/DE1/I2C_Controller.v) I2C interface (C)2006 Altera Corporation
+  * [soundcodec.v](https://github.com/svofski/vector06cc/blob/master/src/DE1/soundcodec.v) sound interface toplevel
+  * [audio\_io.v](https://github.com/svofski/vector06cc/blob/master/src/DE1/audio_io.v) codec interface
+  * [I2C\_AV\_Config.v](https://github.com/svofski/vector06cc/blob/master/src/DE1/I2C_AV_Config.v) audio codec configurator (C)2006 Altera Corporation
+  * [I2C\_Controller.v](https://github.com/svofski/vector06cc/blob/master/src/DE1/I2C_Controller.v) I2C interface (C)2006 Altera Corporation
 
 # Connections and principle of operation #
 
 `soundcodec.v` has very simple interface.
-|`clk18`|in|1|18MHz master clock for the codec|
+
+|Pin|Dir|Description|
 |:------|:-|:|:-------------------------------|
+|`clk18`|in|1|18MHz master clock for the codec|
 |`pulses`|in|4 |1-bit sound streams, they're sampled into clk18 clock domain|
 |`pcm`|in|8 |8-bit mono PCM stream from AY|
 |`tapein`|out|1 |1-bit tape input, passed through adaptive threshold|
@@ -21,7 +23,7 @@
 |`iAUD_ADCDAT`|in|1 |ADCdata in|
 |`oAUD_ADCLRCK`|out|1 |ADC L/R clock|
 
-**NB1**: `AUD_XCK` must be assigned same clock as `clk18`, probably in the top level: see [associated issue](http://code.google.com/p/vector06cc/issues/detail?id=9);
+**NB1**: `AUD_XCK` must be assigned same clock as `clk18`, probably in the top level: see [associated issue] #9
 
 **NB2**: 12MHz (256fs) clock can be used instead of 18MHz clock (384fs)
 
