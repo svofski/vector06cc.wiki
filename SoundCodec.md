@@ -23,7 +23,7 @@
 |`iAUD_ADCDAT`|in|1 |ADCdata in|
 |`oAUD_ADCLRCK`|out|1 |ADC L/R clock|
 
-**NB1**: `AUD_XCK` must be assigned same clock as `clk18`, probably in the top level: see [associated issue](#9)
+**NB1**: `AUD_XCK` must be assigned same clock as `clk18`, probably in the top level: see [associated issue](https://github.com/svofski/vector06cc/issues/9)
 
 **NB2**: 12MHz (256fs) clock can be used instead of 18MHz clock (384fs)
 
