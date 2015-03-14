@@ -8,7 +8,7 @@ This version of T80 is the most accurate implementation of 8080 to date. The com
 
 Make sure to browse the Wiki, GettingStarted is a nice place to start. Also check out the [videos](http://www.youtube.com/view_play_list?p=8750FB243935EDE2) of work in progress. Returning users please check [Revision\_History](Revision_History.md) page for news.
 
-![http://vector06cc.googlecode.com/svn/trunk/doc/putupchik.jpg](http://vector06cc.googlecode.com/svn/trunk/doc/putupchik.jpg)
+![PutUp Screenshot](https://github.com/svofski/vector06cc/wiki/putupchik.jpg)
 
 Этот проект полностью воссоздает цветной компьютер [Вектор-06Ц](http://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BA%D1%82%D0%BE%D1%80-06%D1%86) без зеленых конденсаторов. Весь компьютер, включая процессор и дисковод, помещается в одной микросхеме ПЛИС, а его структура и поведение описаны на языках Verilog и VHDL. Если вы не знаете, что это такое, но хотите узнать, сходите на [fpga4fun](http://fpga4fun.com).
 
