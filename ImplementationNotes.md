@@ -29,8 +29,9 @@ The matrix itself is simulated rather physically, see `rowbits` assignment in `v
 
 Special keys on the keyboard:
 
+|PC|Вектор-06ц|Коментарий|
+|----|----|-----
 |**F11**|БЛК+ВВОД|сброс ПК с подключением ПЗУ загрузчика. Программа в загрузчике отслеживает состояние клавиш при старте и удерживая F1, F2, F1+F2 можно принудительно выбирать загрузку с кассеты, квазидиска или дискеты|
-|------|--------------|---
 |**F12**|БЛК+СБР|запуск загруженной программы. При нажатии на эту клавишу, отключается ПЗУ загрузчика и осуществляется сброс процессора, который начинает исполнять программу в ОЗУ с адреса $0000|
 |**ScrollLock**|OSD Menu|нажатие на эту клавишу вызывает экранное меню из которого можно выбрать образ дискеты (DISK), сбросить ПК (RESET), перезапустить программу (RESTART), захватить шину для JTAG интерфейса/приостановить работу (HOLD).|
 |**CapsLock**|РУС/ЛАТ|Переключение языка ввода в некоторых программах; см. красный светодиод #9|
@@ -52,8 +53,9 @@ See also: [Техническое описание](Technical_Description.md)
 _Aka kvaz, квазидиск_.
 
 Same SRAM chip is used for main memory and for the RAM disk. The complete memory map can be laid out approximately like this (addresses given in byte mode, divide by 2 for physical figures):
-|00000|Main RAM|
+|Address|Contents|
 |:----|:-------|
+|00000|Main RAM|
 |10000|Ramdisk page 0|
 |20000|Ramdisk page 1|
 |30000|Ramdisk page 2|
@@ -94,8 +96,9 @@ Also see Technical\_Description for Vector-06C port map, [Секреты Век�
 
 -
 ### FDC Memory Map ###
-|0000-01FF|512|`lowmem_en`|Zeropage and 6502 stack|
+|Addr|Size|Section|Comment|
 |:--------|:--|:----------|:----------------------|
+|0000-01FF|512|`lowmem_en`|Zeropage and 6502 stack|
 |0200-05FF|1024|`bufmem_en`|Disk exchange buffer|
 |0800-(8000)|18K|`rammem_en`|General purpose RAM|
 |E000-E0FF|  |`ioports_en`|I/O area|
@@ -104,8 +107,9 @@ Also see Technical\_Description for Vector-06C port map, [Секреты Век�
 -
 ### CPU I/O Ports ###
 Ports start at memory location $E000:
-|E000|MMC\_A: bit0 = SD\_DAT3/CS|
+|Addr|Port|
 |:---|:-------------------------|
+|E000|MMC\_A: bit0 = SD\_DAT3/CS|
 |E001|SPDR: SPI data register, same as in AVR|
 |E002|SPSR: read: SPI status register: bit 0=SPIF; write: bits [6:4] number of 512-byte blocks to read, initiate transfer; bit 7=write/read|
 |E003|OSD Joystick: {0,0,0,Right,Left,Up,Down,Fire}|
@@ -125,8 +129,9 @@ Ports start at memory location $E000:
 
 -
 ### CPU Requests ###
-|`CPU_REQUEST_READ` | 8'h10 | Request to read one sector at `oTRACK`, `oSECTOR`, bit1=drive,bit0=side (head #) |
+|Request|Code|Description|
 |:------------------|:------|:---------------------------------------------------------------------------------|
+|`CPU_REQUEST_READ` | 8'h10 | Request to read one sector at `oTRACK`, `oSECTOR`, bit1=drive,bit0=side (head #) |
 |`CPU_REQUEST_WRITE`|8'h20 |  Request to write one sector at `oTRACK`, `oSECTOR`; bit1=drive,bit0=side (head #) |
 |`CPU_REQUEST_READADDR` | 8'h30| Request to read sector address (return 6 byte header),bit 1=drive,bit0=side |
 |`CPU_REQUEST_NOP`|8'h40| A time waster |
