@@ -6,7 +6,7 @@ The project uses a mixture of Verilog and VHDL code. All original code is writte
 
 This version of T80 is the most accurate implementation of 8080 to date. The complete set of [8080 Exerciser](http://www.sunhillow.eu/8080exerciser/) test results matches that of the real CPU.
 
-Make sure to browse the Wiki, GettingStarted is a nice place to start. Also check out the [videos](http://www.youtube.com/view_play_list?p=8750FB243935EDE2) of work in progress. Returning users please check [Revision\_History](Revision_History.md) page for news.
+Make sure to browse the [Wiki](../wiki), [Getting Started](../wiki/GettingStarted) is a nice place to start. Also check out the [videos](http://www.youtube.com/view_play_list?p=8750FB243935EDE2) of work in progress. Returning users please check [Revision\_History](Revision_History.md) page for news.
 
 ![PutUp Screenshot](https://github.com/svofski/vector06cc/wiki/putupchik.jpg)
 
