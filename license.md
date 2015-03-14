@@ -4,7 +4,7 @@ Please see [LICENSE.TXT](http://vector06cc.googlecode.com/svn/trunk/LICENSE.TXT)
 
 # License #
 
-Copyright (c) 2007, Viacheslav Slavinsky
+Copyright (c) 2007-2015 Viacheslav Slavinsky
 
 All rights reserved.
 
